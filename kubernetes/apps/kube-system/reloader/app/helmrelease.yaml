@@ -24,6 +24,7 @@ spec:
       deployment:
         replicas: 2
       readOnlyRootFileSystem: true
+      reloadStrategy: annotations
       podMonitor:
         enabled: true
         namespace: "{{ .Release.Namespace }}"
